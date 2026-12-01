@@ -7,10 +7,10 @@ To determine the acceleration of four bar linkages given, input is crank(ω2) an
 
 
 ## PROCEDURE:
-1.Select the Grashof four-bar mechanism and identify the four links A, B, C and D.
-2.Draw the position diagram with a scale of 1:1 and construct the velocity diagram.
-3.Draw the acceleration diagram with a scale of 2:1 by finding the radial and tangential components.
-4.Calculate and observe the acceleration of the links using the simulation.
+1.Select the Grashof four-bar mechanism and identify the four links A, B, C and D.                                                                                    
+2.Draw the position diagram with a scale of 1:1 and construct the velocity diagram.                                                                                              
+3.Draw the acceleration diagram with a scale of 2:1 by finding the radial and tangential components.                                                                             
+4.Calculate and observe the acceleration of the links using the simulation.                                                                                                  
 <img width="1018" height="500" alt="Screenshot 2026-12-01 184526" src="https://github.com/user-attachments/assets/2d841131-3ec1-4959-b93e-c255fabb22a6" />
 
 ## Output:
